@@ -269,7 +269,7 @@ function TopBar({ activeRoomCode, onLeave }) {
         <div className="topbar-logo">🎨</div>
         <div>
           <p className="eyebrow">online party game</p>
-          <h1 className="topbar-title">Draw &amp; Guess</h1>
+          <h1 className="topbar-title">Madisha</h1>
         </div>
       </div>
       {activeRoomCode ? (
